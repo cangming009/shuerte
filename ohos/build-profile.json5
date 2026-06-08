@@ -1,0 +1,69 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/cangming/.ohos/config/default_ohos_4jIkNg-_pGc-pioYy_o_nQ5AS6TLGLT7JibtqYGAIAQ=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001A23F8FDA464746045F52ED7555D6758FA0D4995D286061E707CB39F17132C10EF03938BD38F61",
+          "profile": "/Users/cangming/.ohos/config/default_ohos_4jIkNg-_pGc-pioYy_o_nQ5AS6TLGLT7JibtqYGAIAQ=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/cangming/.ohos/config/default_ohos_4jIkNg-_pGc-pioYy_o_nQ5AS6TLGLT7JibtqYGAIAQ=.p12",
+          "storePassword": "0000001A0A65995B4BC93F5F194B6223EE3353A7E770490549A12A4705264C2FE9975799EBA1AD014395"
+        }
+      },
+      {
+        "name": "cmapp",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "/Users/cangming/Documents/work/key/cmapp.p12",
+          "storePassword": "0000001E12699BE118A378EAFB6620B929C811A9AAFD877E7E2BA33238CCFC9EDB81A32CED69A1F6E0DA290021DF",
+          "keyAlias": "cmapp",
+          "keyPassword": "0000001E75D68A3E3FDF0B8764188325F37CCD63D7BE19EE70D28B12736839FC13D176EECA387A9624500BEC3C17",
+          "signAlg": "SHA256withECDSA",
+          "profile": "/Users/cangming/DevEcoStudioProjects/shuerte/Release.p7b",
+          "certpath": "/Users/cangming/Documents/work/HarmonyCerts/suishoumazi/cmapp.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.1.0(23)",
+        "compatibleSdkVersion": "6.0.2(22)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug"
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

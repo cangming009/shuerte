@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "ui:audit": "node $HOME/.claude/skills/flutter-ui-automation/scripts/ui_flow_audit_cdp.mjs",
+    "ui:layers": "bash $HOME/.claude/skills/flutter-ui-automation/scripts/run_ui_automation_layers.sh",
+    "ui:visual": "node $HOME/.claude/skills/flutter-ui-automation/scripts/visual_snapshot_gate.mjs",
+    "ui:allure": "node $HOME/.claude/skills/flutter-ui-automation/scripts/generate_allure_results.mjs"
+  },
+  "devDependencies": {
+    "allure-commandline": "^2.34.1",
+    "ws": "^8.21.0"
+  }
+}

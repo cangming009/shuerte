@@ -1,0 +1,15 @@
+version: 1
+project: shuerte
+keywords:
+  open_app_first_run:
+    description: 清空本地状态后打开应用入口，等待启动页出现。
+  complete_baseline:
+    description: 点击首次测评入口，完成 3x3、4x4、5x5 基线测评并返回首页。
+  complete_number_training:
+    description: 选择数字方格，开始训练，验证暂停/退出弹层，然后按顺序完成训练。
+  complete_letter_training:
+    description: 选择字母方格，从 A 到 Y 顺序完成训练。
+  complete_poem_training:
+    description: 选择古诗排序，按原诗句顺序完成训练。
+  verify_records_and_profile:
+    description: 打开记录页和我的页，验证本地记录、趋势和设置入口。

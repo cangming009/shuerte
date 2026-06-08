@@ -1,0 +1,64 @@
+version: 1
+project: shuerte
+key_registry: lib/testing/app_test_keys.dart
+keywords: keywords/flutter_ui_keywords.yaml
+reporter: allure
+suites:
+  - id: layer1_web_cdp
+    layer: layer1-web-cdp
+    cases:
+      - id: APP-L1-001
+        name: 首页-测评-训练-结果-记录-我的主链路
+        flow:
+          - action: tap
+            id: splash.start
+          - action: tap
+            id: home.assessment.entry
+          - action: tap
+            id: baseline.intro.start
+          - action: assert_text
+            text: 基线报告
+          - action: tap
+            id: baseline.report.home
+          - action: tap
+            id: home.trainingTypes.open
+          - action: tap
+            id: trainingType.number
+          - action: tap
+            id: training.prepare.start
+          - action: assert_text
+            text: 训练结果
+          - action: tap
+            id: result.records
+          - action: tap
+            id: bottom.home
+          - action: tap
+            id: trainingType.letter
+          - action: tap
+            id: trainingType.poem
+          - action: tap
+            id: bottom.profile
+  - id: layer2_flutter_key_finder
+    layer: layer2-flutter-key-finder
+    cases:
+      - id: APP-L2-001
+        name: shows first-run splash and enters home after one tap
+        finder: AppTestKeys.splashStart
+        expected:
+          - 启动页显示应用名称和开始体验。
+          - 点击 splash.start 后进入首页。
+          - 首页显示今日训练与开始今日训练按钮。
+      - id: APP-L2-002
+        name: persists splash completion for the next app launch
+        expected:
+          - AppState 首次启动 hasSeenSplash 为 false。
+          - 调用 markSplashSeen 后重新创建 AppState。
+          - 本地状态恢复 hasSeenSplash 为 true。
+  - id: layer3_visual_gate
+    layer: layer3-screenshot-ui-acceptance
+    cases:
+      - id: APP-L3-001
+        name: 22 张主流程截图可读、尺寸正确且非空白
+        screenshots:
+          expected_count: 22
+          viewport: 393x852
